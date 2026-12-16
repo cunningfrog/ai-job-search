@@ -4,51 +4,47 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
+<!-- No formal assessment (PI, DISC, Myers-Briggs, StrengthsFinder) is on file. The lines below
+marked [Inferred from resume] are drawn only from the resume; review them before relying on them.
+Everything marked [OPEN] is for Harsh to fill in. -->
 
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+Harsh Pandey has no behavioral assessment on file yet. [OPEN: add results or a self-assessment]
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| [OPEN] | [OPEN] | [OPEN] |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **End-to-end ownership:** owned the full model lifecycle during the Labmentix internship. *[Inferred from resume - review before relying on this]*
+- **Builder who ships:** projects are built and deployed as services (FastAPI, Docker, Streamlit) rather than left as notebooks. *[Inferred from resume - review before relying on this]*
+- **Measures results:** evaluates work with metrics (RAGAS, 92% classification accuracy). *[Inferred from resume - review before relying on this]*
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Cross-functional teams integrating AI into products (Labmentix internship). *[Inferred from resume - review before relying on this]*
+- Remote collaboration with Git-based workflows (Labmentix, Dyizan). *[Inferred from resume - review before relying on this]*
+- [OPEN: environments you thrive in]
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- **Early-career experience:** two internships, no full-time role yet. Frame as fast, hands-on learning with deployed projects.
+- [OPEN]
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- "ownership", "end to end", "ship to production", "build and deploy"
+- [OPEN]
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+- [OPEN]
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- [OPEN]
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** lead with shipped, measurable work (RAG service with RAGAS evaluation, deployed TensorFlow models).
+- **CV:** emphasise deployment, evaluation and the full ML lifecycle.
+- **Interviews:** use the STAR outlines in 07-interview-prep.md once filled in.
+- **Don't overstate:** internship scope (remote, six months); do not imply full-time or senior production ownership.

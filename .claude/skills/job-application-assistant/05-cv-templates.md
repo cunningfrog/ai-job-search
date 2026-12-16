@@ -93,7 +93,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Harsh Pandey - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -103,16 +103,16 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Harsh}{Pandey}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
+\address{Chennai, India}{}{}
+\phone[mobile]{+91-9264967774}
+\email{harshpandey2501@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://linkedin.com/in/harsh-pandey-5aa081239}{\nolinkurl{linkedin.com/in/harsh-pandey-5aa081239}}\\\href{https://github.com/cunningfrog}{\nolinkurl{github.com/cunningfrog}}\end{tabular}}
 
 \begin{document}
 \makecvtitle
@@ -174,11 +174,11 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For AI/ML Engineer, GenAI / LLM Engineer and Data Scientist roles:**
+> Final-year B.Tech CSE (AI/ML) student at SRMIST (CGPA 8.1, graduating Aug 2027) who owned the full model lifecycle, from preprocessing to deployment, during a six-month AI/ML internship at Labmentix, shipping TensorFlow models into production environments. Built and deployed a RAG Document Q\&A service (LangChain, FAISS, FastAPI, Docker) with source-cited answers, measured with RAGAS and improved through hybrid search. Salesforce Certified Agentforce Specialist.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Software Engineer / Backend roles:**
+> Final-year B.Tech CSE (AI/ML) student at SRMIST (CGPA 8.1, graduating Aug 2027) with grounding in data structures and algorithms, OOP and database systems, and hands-on work building REST services with FastAPI, PostgreSQL and Docker. Interned in web development at Dyizan (HTML, CSS, JavaScript, Git workflows) and in AI/ML at Labmentix, where I deployed TensorFlow models into production environments.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

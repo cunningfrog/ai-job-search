@@ -1,10 +1,8 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Harsh Pandey
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Harsh Pandey, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,87 +11,76 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
+<!-- Populated from Harsh_Pandey_Resume_CGPA_8.1.pdf (Dec 2026). [OPEN: ...] items are not in the
+resume and are for Harsh to fill in. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Harsh Pandey
+- **Location:** Chennai, India (open to relocating within India or abroad; on-site, hybrid or remote)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | English | [OPEN: level] |
+  | [OPEN: other languages] | [OPEN: level] |
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Final-year B.Tech CSE (AI/ML) student at SRMIST, graduating Aug 2027. Seeking fresher / new-graduate roles and internships.
+- **LinkedIn headline:** "[OPEN: copy your LinkedIn headline; resume headline is AI/ML & Generative AI Engineer]"
 
 ### Work authorization
-<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
-"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
-Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
-for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
-Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** [OPEN: not in the resume. Example: "India: citizen, no sponsorship needed". Add one entry per country you apply in]
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **B.Tech in Computer Science & Engineering (AI/ML)** (Aug 2023-Aug 2027, in progress) - SRM Institute of Science and Technology (SRMIST), Chennai. CGPA 8.1 (use 8.1 on applications)
+  - Topics: Data Structures & Algorithms; Object-Oriented Programming; Database Systems; Computer Networks; Deep Learning; Business Intelligence & Analytics
+- **Class XII (CBSE) 79.5%, Class X (CBSE) 95%** (Apr 2021-Apr 2023) - Amity International School, Gurgaon
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **AI/ML Intern** (Jul 2025 - Dec 2025) - **Labmentix** (Remote)
+  - Built and deployed ML models with Python and TensorFlow, streamlining feature engineering and preprocessing to improve data pipeline efficiency
+  - Owned the end-to-end model lifecycle: preprocessing, feature engineering, training, evaluation, deployment
+  - Collaborated with cross-functional teams to integrate AI-driven solutions into production environments
+- **Web Development Intern** (Jun 2025 - Jul 2025) - **Dyizan** (Remote)
+  - Built and deployed responsive web apps (HTML, CSS, JavaScript); set up Git-based workflows that reduced merge conflicts
+
+### Projects
+- **Document Q&A Assistant using RAG** - LangChain, FAISS, LLM API, FastAPI, Docker, Streamlit; source-cited answers; RAGAS evaluation; hybrid search
+- **AI DevOps Agent** - investigates failed CI/CD deployments and suggests fixes; GitHub Actions, Docker, Kubernetes via MCP
+- **Personal Data Intelligence Vault** - RAG over personal documents; FastAPI, PostgreSQL, vector DB
+- **Customer Sentiment Analysis Bot** - BeautifulSoup scraping + NLTK/Scikit-learn; 92% accuracy
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python, TensorFlow, PyTorch, Keras, Scikit-learn, Pandas, LangChain, FAISS, LLM APIs, RAG, prompt engineering, NLP, FastAPI, Docker
+- **Secondary:** C++, Java, JavaScript, SQL, OpenCV, NLTK, PostgreSQL, vector databases, Node.js, React, Streamlit, Git, GitHub Actions, MCP
+- **Domain:** ML lifecycle (preprocessing to deployment), deep learning, NLP, computer vision, retrieval-augmented generation, DSA, OOP
+- **Software:** Docker, Git, GitHub Actions, Kubernetes (project level), Streamlit
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Salesforce Certified Agentforce Specialist** - completed Dec 2025 (Credential ID 7109235)
+- **Oracle Certified Foundations Associate** - 2025
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None.
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- [OPEN: hackathons or awards, if any]
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- No formal assessment on file. See `02-behavioral-profile.md` (items there are inferred from the resume and marked for review).
+- **Strengths:** end-to-end ownership of ML work; ships deployed services; measures results [inferred from resume]
+- **Growth areas:** [OPEN]
+- **Thrives in:** [OPEN]
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- [OPEN]
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- AI/ML first: product companies, GCCs (global capability centres) and funded AI/ML startups, in India or abroad
+- Any other tech role (software, backend, data) as a second choice
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Roles that require a Master's degree, an MBA, or 2+ years of full-time experience (not met as a 2027 graduate)
+- [OPEN: anything else, e.g. minimum stipend or salary, locations you won't move to]
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

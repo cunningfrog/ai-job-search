@@ -1,4 +1,4 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Harsh Pandey
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
@@ -67,149 +67,115 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Harsh Pandey - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
     pdfpagemode=UseNone,
 }}
-\usepackage[scale=0.80]{geometry}
+\usepackage[hscale=0.74,vscale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
+\raggedbottom
 
 % personal data
-\name{[First]}{[Last]}
+\name{Harsh}{Pandey}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
+\address{Chennai, India}{}{}
+\phone[mobile]{+91-9264967774}
+\email{harshpandey2501@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[https://linkedin.com/in/your-profile]}{\nolinkurl{[https://linkedin.com/in/your-profile]}}\\\href{[https://github.com/your-username]}{\nolinkurl{[https://github.com/your-username]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://linkedin.com/in/harsh-pandey-5aa081239}{\nolinkurl{linkedin.com/in/harsh-pandey-5aa081239}}\\\href{https://github.com/cunningfrog}{\nolinkurl{github.com/cunningfrog}}\end{tabular}}
 
 \begin{document}
 
 \makecvtitle
 
-% ============================================================
-%     PROFILE STATEMENT
-% ============================================================
-
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
-
-% ============================================================
-%     CORE COMPETENCIES
-% ============================================================
+\small{Final-year B.Tech CSE (AI/ML) student at SRMIST (CGPA 8.1, graduating Aug 2027) who owned the full model lifecycle, from preprocessing to deployment, during a six-month AI/ML internship at Labmentix, shipping TensorFlow models into production environments. Built and deployed a RAG Document Q\&A service (LangChain, FAISS, FastAPI, Docker) with source-cited answers, measuring quality with RAGAS and improving retrieval through hybrid search. Salesforce Certified Agentforce Specialist (Dec 2025).}
 
 \section{Core Competencies}
 \vspace{1pt}
 \begin{itemize}
-
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
-
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
-
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
-
+\item \textbf{Machine Learning \& Deep Learning}: model training and evaluation, feature engineering, data preprocessing; TensorFlow, PyTorch, Keras, Scikit-learn, Pandas.
+\item \textbf{Generative AI \& LLMs}: retrieval-augmented generation, prompt engineering, LangChain, FAISS, LLM APIs, RAGAS evaluation, hybrid search, MCP-based agents.
+\item \textbf{NLP \& Computer Vision}: NLTK, text classification, OpenCV.
+\item \textbf{Backend \& Deployment}: FastAPI, REST API development, Docker, PostgreSQL, vector databases, Streamlit, Git, GitHub Actions.
+\item \textbf{Programming \& CS Fundamentals}: Python, C++, Java, JavaScript, SQL; data structures \& algorithms, object-oriented programming, Node.js, React, HTML/CSS.
 \end{itemize}
-
-% ============================================================
-%     PROFESSIONAL EXPERIENCE
-% ============================================================
 
 \section{Professional Experience}
-\vspace{3pt}
+\vspace{7pt}
 \begin{itemize}
-
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Jul 2025 - Dec 2025}{AI/ML Intern}{Labmentix}{Remote}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item {Built and deployed machine learning models using Python and TensorFlow, streamlining feature engineering and preprocessing to improve data pipeline efficiency.}
+    \item {Owned the end-to-end model lifecycle: data preprocessing, feature engineering, training, evaluation and deployment.}
+    \item {Collaborated with cross-functional teams to integrate AI-driven solutions into production environments.}
 \end{itemize}}}
-
-\vspace{3pt}
-
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\vspace{7pt}
+\item{\cventry{Jun 2025 - Jul 2025}{Web Development Intern}{Dyizan}{Remote}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item {Built and deployed responsive web applications with HTML, CSS and JavaScript, and set up Git-based workflows that reduced merge conflicts across the team.}
 \end{itemize}}}
-
-\vspace{3pt}
-
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
-\begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-\end{itemize}}}
-
 \end{itemize}
 
-% ============================================================
-%     EDUCATION
-% ============================================================
+\section{Projects}
+\vspace{7pt}
+\begin{itemize}
+\item{\cventry{}{Python, LangChain, FAISS, LLM API, FastAPI, Docker}{Document Q\&A Assistant using RAG}{}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Built a retrieval-augmented generation pipeline: document chunking, embeddings, FAISS vector search and an LLM API that returns grounded answers with source citations.}
+    \item {Evaluated retrieval and answer quality with RAGAS and improved results using hybrid search.}
+    \item {Exposed the system as a FastAPI service, containerised with Docker, with a Streamlit interface.}
+\end{itemize}}}
+\vspace{7pt}
+\needspace{6\baselineskip}
+\item{\cventry{}{Python, GitHub Actions, Docker, Kubernetes, MCP}{AI DevOps Agent}{}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Built an AI agent that investigates failed CI/CD deployments and suggests fixes for the issues it detects.}
+    \item {Connected the agent to GitHub Actions, Docker and Kubernetes through MCP to gather context for diagnosis.}
+\end{itemize}}}
+\vspace{7pt}
+\item{\cventry{}{Python, FastAPI, PostgreSQL, Vector DB, RAG}{Personal Data Intelligence Vault}{}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Built a RAG application to securely search and chat with personal documents, using vector search to ground answers in the user's own files.}
+    \item {Developed a FastAPI backend with PostgreSQL for application data and a vector database for embeddings.}
+\end{itemize}}}
+\vspace{7pt}
+\item{\cventry{}{Python, NLTK, Scikit-learn, BeautifulSoup}{Customer Sentiment Analysis Bot}{}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Designed a web scraping and NLP pipeline to collect and classify product reviews, reaching 92\% sentiment classification accuracy.}
+\end{itemize}}}
+\end{itemize}
 
 \section{Education}
 \vspace{1pt}
 \begin{itemize}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\item{\cventry{Aug 2023 - Aug 2027}{B.Tech, Computer Science \& Engineering (AI/ML)}{SRM Institute of Science and Technology (SRMIST)}{Chennai, India}{}{\vspace{1pt}
+In progress, expected Aug 2027. CGPA 8.1. Coursework: Data Structures \& Algorithms; Object-Oriented Programming; Database Systems; Computer Networks; Deep Learning; Business Intelligence \& Analytics.
 }}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\vspace{7pt}
+\item{\cventry{Apr 2021 - Apr 2023}{Class XII and Class X (CBSE)}{Amity International School}{Gurgaon, India}{}{\vspace{1pt}
+Class XII: 79.5\%. Class X: 95\%.
 }}
-
 \end{itemize}
 
-% ============================================================
-%     LANGUAGES
-% ============================================================
-
-\section{Languages}
+\section{Certifications}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
+\item {\textbf{Salesforce Certified Agentforce Specialist} (Dec 2025), Credential ID 7109235.}
+\item {\textbf{Oracle Certified Foundations Associate} (2025).}
 \end{itemize}
 
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
+\section{Links}
 \vspace{1pt}
 \begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
+\item {Portfolio: \href{https://personal-portfolio-website4p6q.vercel.app}{\nolinkurl{personal-portfolio-website4p6q.vercel.app}}}
 \end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
-\end{itemize}
-
-% ============================================================
-%     REFERENCES
-% ============================================================
 
 \section{References}
 \vspace{1pt}

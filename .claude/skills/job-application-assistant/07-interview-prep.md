@@ -16,26 +16,44 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+<!-- Built from the resume (Dec 2026). Only the outline below is in the resume: fill in the
+Situation, Task, Action and Result details yourself before using these in an interview. -->
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. Labmentix internship: end-to-end model lifecycle (ML engineering, ownership)
+**Source:** Resume, AI/ML Intern, Labmentix (Jul 2025 - Dec 2025)
+**What happened:** Owned data preprocessing, feature engineering, training, evaluation and deployment of TensorFlow models, and integrated them into production environments with cross-functional teams.
+**Use for:** "Walk me through an ML project end to end", "Tell me about working with other teams"
+- Situation: [OPEN]
+- Task: [OPEN]
+- Action: [OPEN]
+- Result: [OPEN: any metric, e.g. pipeline speed-up or model quality]
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. Document Q&A Assistant using RAG (GenAI, evaluation)
+**Source:** Resume project
+**What happened:** Built a RAG pipeline (chunking, embeddings, FAISS, LLM API) with source citations, measured it with RAGAS and improved retrieval with hybrid search; served via FastAPI in Docker with a Streamlit UI.
+**Use for:** "How do you evaluate an LLM system?", "Tell me about a technical improvement you made"
+- Situation: [OPEN]
+- Task: [OPEN]
+- Action: [OPEN]
+- Result: [OPEN: RAGAS scores before and after hybrid search, if you have them]
+
+### 3. AI DevOps Agent (agents, MCP, debugging)
+**Source:** Resume project
+**What happened:** Built an agent that investigates failed CI/CD deployments and suggests fixes, connected to GitHub Actions, Docker and Kubernetes through MCP.
+**Use for:** "Tell me about an AI agent you built", "How do you debug production failures?"
+- Situation: [OPEN]
+- Task: [OPEN]
+- Action: [OPEN]
+- Result: [OPEN]
+
+### 4. Customer Sentiment Analysis Bot (NLP, measurable result)
+**Source:** Resume project
+**What happened:** Scraped product reviews with BeautifulSoup and classified sentiment with NLTK and Scikit-learn at 92% accuracy.
+**Use for:** "Tell me about a classic ML project", "How did you measure success?"
+- Situation: [OPEN]
+- Task: [OPEN]
+- Action: [OPEN]
+- Result: 92% sentiment classification accuracy [OPEN: dataset size, baseline]
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
