@@ -73,7 +73,11 @@
     % value here would win and open every CV in fullscreen presentation mode.
     pdfpagemode=UseNone,
 }}
-\usepackage[hscale=0.74,vscale=0.80]{geometry}
+\usepackage[scale=0.80]{geometry}
+% Fresher-length CV: narrower text block (wider side margins) so two pages are
+% filled without padding. Vertical geometry stays at the stock 0.80 so the page
+% number keeps its place for verify_layout.py.
+\geometry{width=0.74\paperwidth}
 \usepackage{import}
 \usepackage{needspace}
 \raggedbottom

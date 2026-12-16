@@ -100,7 +100,11 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     pdfpagemode=UseNone,
 }}
 \usepackage[scale=0.80]{geometry}
+% Fresher-length CV: narrower text block so two pages are filled without padding.
+\geometry{width=0.74\paperwidth}
 \usepackage{import}
+\usepackage{needspace}
+\raggedbottom
 
 % Personal data
 \name{Harsh}{Pandey}
@@ -305,6 +309,8 @@ Cut content — do not compress geometry or `\vspace`. See "Relevance-weighted c
 
 **Problem: content finishes early on page 2 (feels thin)**
 Restore the highest-relevance item that was previously cut — a CV that ends mid-page 2 looks incomplete.
+
+For this profile (a fresher with two internships and four projects), the template already uses `\geometry{width=0.74\paperwidth}`, `\raggedbottom`, 7pt spacing between entries and `\needspace{6\baselineskip}` before each project entry; with those, the full content fills two pages and passes `verify_layout.py`. Never pad with content the profile does not support.
 
 ## ATS Parseability
 
