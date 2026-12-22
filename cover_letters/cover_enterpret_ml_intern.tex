@@ -1,0 +1,46 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cover Letter - Enterpret, Machine Learning Intern
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{cover}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\rfoot{Page \thepage \hspace{0pt}}
+\thispagestyle{empty}
+\renewcommand{\headrulewidth}{0pt}
+\begin{document}
+
+\namesection{}{\Huge{Harsh Pandey}}{  \href{mailto:harshpandey2501@gmail.com}{harshpandey2501@gmail.com} | +91-9264967774 |  \urlstyle{same}\href{https://linkedin.com/in/harsh-pandey-5aa081239}{\nolinkurl{linkedin.com/in/harsh-pandey-5aa081239}}
+}
+
+\currentdate{\today}
+\lettercontent{Dear Enterpret Hiring Team,}
+
+\lettercontent{I am applying for the Machine Learning Intern role in Bengaluru. I am a final-year B.Tech CSE (AI/ML) student at SRMIST with a CGPA of 8.1, and two of my projects sit close to what Enterpret builds: one retrieves and grounds LLM answers, the other classifies customer reviews.}
+
+\lettercontent{Here is the work most relevant to the internship, all of it written in Python:}
+
+{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/, BoldFont = Raleway-Bold]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont
+\begin{itemize}
+    \item {\textbf{End-to-end RAG system:} designed and built a Document Q\&A assistant, from chunking and FAISS retrieval to an LLM API with source citations, served through FastAPI and Docker.}
+    \item {\textbf{Evaluation:} measured retrieval and answer quality with RAGAS and used the results to add hybrid search.}
+    \item {\textbf{Review classification:} built a scraping and NLP pipeline for product reviews that reached 92\% sentiment accuracy.}
+    \item {\textbf{Production work:} six months at Labmentix as an AI/ML intern, taking TensorFlow models from preprocessing to deployment.}
+\end{itemize}\par}
+\vspace{6pt}
+
+\lettercontent{Turning thousands of reviews, tickets and survey answers into something a product team can act on is a problem I first met in my sentiment project, at a much smaller scale. I would like to see how Enterpret solves it with LLMs in production, and to ship part of a real feature with engineers who treat evaluation as part of the build. I am open to working onsite in Bengaluru.}
+
+\lettercontent{When something I built breaks, I trace it back through the data, the retrieval and the prompt before changing anything, and I write down what I find. I would welcome the chance to talk further.}
+
+\lettercontent{I look forward to hearing from you.}
+
+\begin{flushright}
+\closing{Kind regards,}
+
+\signature{Harsh Pandey}
+\end{flushright}
+\end{document}
