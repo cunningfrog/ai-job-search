@@ -1,0 +1,46 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Cover Letter - iion, AI Engineering Intern (Agentic Workflows)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{cover}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\rfoot{Page \thepage \hspace{0pt}}
+\thispagestyle{empty}
+\renewcommand{\headrulewidth}{0pt}
+\begin{document}
+
+\namesection{}{\Huge{Harsh Pandey}}{  \href{mailto:harshpandey2501@gmail.com}{harshpandey2501@gmail.com} | +91-9264967774 |  \urlstyle{same}\href{https://linkedin.com/in/harsh-pandey-5aa081239}{\nolinkurl{linkedin.com/in/harsh-pandey-5aa081239}}
+}
+
+\currentdate{\today}
+\lettercontent{Dear iion Hiring Team,}
+
+\lettercontent{I am applying for the AI Engineering Intern (Agentic Workflows) role. I am in my final year of B.Tech CSE (AI/ML) at SRMIST with a CGPA of 8.1, and the project I am proudest of is an agent: it reads a failed CI/CD run, gathers context and proposes a fix.}
+
+\lettercontent{That AI DevOps Agent connects to GitHub Actions, Docker and Kubernetes through the Model Context Protocol, and building it showed me how much an agent's output depends on the tools and context it is given. Related work:}
+
+{\raggedright\fontspec[Path = OpenFonts/fonts/raleway/, BoldFont = Raleway-Bold]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont
+\begin{itemize}
+    \item {\textbf{MCP and tool use:} wrote the integrations that let the agent query CI/CD and container state before it reasons about a failure.}
+    \item {\textbf{Grounded answers:} built a RAG service with LangChain, FAISS and an LLM API that cites its sources, evaluated with RAGAS.}
+    \item {\textbf{Python and APIs:} served my projects through FastAPI, with PostgreSQL behind them and Git-based workflows.}
+    \item {\textbf{Production exposure:} a six-month AI/ML internship at Labmentix, deploying TensorFlow models.}
+\end{itemize}\par}
+\vspace{6pt}
+
+\lettercontent{iion's move from rules-based automation to agents, tested in shadow mode before they act, matches what I learned from my own agent: getting it to run is the easy part, and checking its reasoning is the real work. I would value doing that on live operations with the Head of BI and the AI Task Force.}
+
+\lettercontent{I like breaking a vague problem into steps an agent can follow, and I pick up new frameworks quickly when a project needs them. I would welcome a conversation about the role.}
+
+\lettercontent{I look forward to hearing from you.}
+
+\begin{flushright}
+\closing{Kind regards,}
+
+\signature{Harsh Pandey}
+\end{flushright}
+\end{document}
